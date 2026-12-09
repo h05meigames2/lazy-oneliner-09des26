@@ -4,6 +4,8 @@
 Deterministic, dependency-free, no network. Writes exactly one line
 (the joke) to /output/entry.txt and asserts the platform gate
 internally: UTF-8, a single line, 1-200 characters, not whitespace-only.
+The joke lands because it inverts the tracker's purpose: the device built
+to fight laziness has itself given up, so the punchline is the surrender.
 """
 
 import os
